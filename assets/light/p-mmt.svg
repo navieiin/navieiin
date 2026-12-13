@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="MakeMyTrip: Refund Tracker: Where&#x27;s my refund, and when will it land?">
+<title>MakeMyTrip: Refund Tracker: Where&#x27;s my refund, and when will it land?</title>
+<style>
+  .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; } .m { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
+  @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  @keyframes shift { 0% { transform: translateX(0); } 50% { transform: translateX(-60px); } 100% { transform: translateX(0); } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  .in { }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  .blink { animation: blink 1.1s step-end infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="1" y="1" width="478" height="148" rx="14" fill="#f6f8f6" stroke="#d8e0db"/>
+<rect x="22" y="24" width="60" height="60" rx="14" fill="#f8ebe4"/>
+<text x="52" y="66" text-anchor="middle" font-size="30">✈️</text>
+<text x="100" y="40" class="m" font-size="12" letter-spacing="1" fill="#a65d43">FEATURE PROPOSAL</text>
+<text x="100" y="68" class="f" font-size="20" font-weight="700" fill="#1b2420">MakeMyTrip: Refund Tracker</text>
+<text x="100" y="94" class="f" font-size="15" fill="#5b6660">Where&#x27;s my refund, and when will it land?</text>
+<text x="456" y="128" text-anchor="end" class="f" font-size="14" font-weight="600" fill="#a65d43">open →</text>
+</svg>
